@@ -1,2 +1,15 @@
 local.yml
 /moodle/
+
+# Secrets / local config
+.env
+
+# Python
+.venv/
+__pycache__/
+
+# Docker stuff
+*.log
+
+# VS Code
+.vscode/
